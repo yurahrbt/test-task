@@ -228,22 +228,4 @@ src/app/
 └── main.py          # Application entry point
 ```
 
-## Features
-
-- ✅ **Async PostgreSQL** with SQLAlchemy and asyncpg
-- ✅ **ARQ Background Workers** - Async task queue for background jobs (saving logs)
-- ✅ **Database Logging** - All application logs are saved to PostgreSQL via ARQ
-- ✅ **CRUD Operations** - Create and search operations for addresses
-- ✅ **Transactions** - All database operations use transactions with rollback on errors
-- ✅ **Database Migrations** - Alembic for schema management
-- ✅ **End-to-End Flow** - From API request to database storage
-
-## Supported Countries
-
-- United States
-- Canada
-- Australia
-- New Zealand
-- United Kingdom
-- Ireland
 

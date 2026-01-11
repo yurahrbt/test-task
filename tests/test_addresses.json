@@ -1,0 +1,146 @@
+{
+  "test_cases": [
+    {
+      "name": "US Address - Full address with name",
+      "text": "Margie McMiller 3800 North Lamar suite 200 Austin TX 78652",
+      "description": "Повна адреса США з ім'ям, адресою, містом, штатом та поштовим індексом"
+    },
+    {
+      "name": "US Address - Business address",
+      "text": "John Smith 123 Main Street Apt 4B New York NY 10001",
+      "description": "Адреса США з квартирою"
+    },
+    {
+      "name": "US Address - Simple address",
+      "text": "1600 Pennsylvania Avenue NW Washington DC 20500",
+      "description": "Проста адреса без імені"
+    },
+    {
+      "name": "US Address - PO Box",
+      "text": "Sarah Johnson PO Box 12345 Los Angeles CA 90001",
+      "description": "Адреса з PO Box"
+    },
+    {
+      "name": "US Address - Street with direction",
+      "text": "Mike Davis 456 South Broadway Street Denver CO 80202",
+      "description": "Адреса з напрямком (South)"
+    },
+    {
+      "name": "Canada Address - Full address",
+      "text": "Jean Dupont 1234 Rue Sainte-Catherine Montreal QC H3B 1A1",
+      "description": "Повна адреса Канади з французькою назвою вулиці"
+    },
+    {
+      "name": "Canada Address - English",
+      "text": "Robert Brown 789 King Street West Toronto ON M5V 1J5",
+      "description": "Канадська адреса англійською"
+    },
+    {
+      "name": "Canada Address - Vancouver",
+      "text": "Emily Chen 321 Granville Street Vancouver BC V6C 1T2",
+      "description": "Адреса у Ванкувері"
+    },
+    {
+      "name": "UK Address - London",
+      "text": "James Wilson 10 Downing Street London SW1A 2AA",
+      "description": "Адреса у Лондоні, Великобританія"
+    },
+    {
+      "name": "UK Address - Manchester",
+      "text": "Sarah Thompson 45 Oxford Road Manchester M1 3BB",
+      "description": "Адреса у Манчестері"
+    },
+    {
+      "name": "UK Address - Edinburgh",
+      "text": "David MacLeod 12 Princes Street Edinburgh EH2 2AN",
+      "description": "Адреса у Единбурзі, Шотландія"
+    },
+    {
+      "name": "Ireland Address - Dublin",
+      "text": "Patrick O'Connor 15 Grafton Street Dublin 2 D02 XY47",
+      "description": "Адреса у Дубліні, Ірландія"
+    },
+    {
+      "name": "Australia Address - Sydney",
+      "text": "Michael Johnson 100 George Street Sydney NSW 2000",
+      "description": "Адреса у Сіднеї, Австралія"
+    },
+    {
+      "name": "Australia Address - Melbourne",
+      "text": "Lisa Anderson 50 Collins Street Melbourne VIC 3000",
+      "description": "Адреса у Мельбурні"
+    },
+    {
+      "name": "New Zealand Address - Auckland",
+      "text": "Emma Williams 25 Queen Street Auckland 1010",
+      "description": "Адреса у Окленді, Нова Зеландія"
+    },
+    {
+      "name": "US Address - With apartment number",
+      "text": "Jennifer Martinez 789 Elm Avenue Unit 5B San Francisco CA 94102",
+      "description": "Адреса з номером квартири/юніту"
+    },
+    {
+      "name": "US Address - Rural address",
+      "text": "Robert Taylor Route 2 Box 456 Springfield MO 65801",
+      "description": "Сільська адреса з Route та Box"
+    },
+    {
+      "name": "US Address - Suite in building",
+      "text": "Tech Corp Suite 300 2000 Main Plaza Houston TX 77002",
+      "description": "Бізнес адреса з номером офісу"
+    },
+    {
+      "name": "Canada Address - With apartment",
+      "text": "Marie Tremblay Apt 12B 456 Rue de la Montagne Montreal QC H3G 1Y7",
+      "description": "Канадська адреса з квартирою"
+    },
+    {
+      "name": "Complex address with multiple lines",
+      "text": "ABC Company Inc 123 Business Park Drive Building C Floor 2 Suite 250 Boston MA 02110",
+      "description": "Складна бізнес адреса з будівлею, поверхом та офісом"
+    }
+  ],
+  "test_with_partial_address": [
+    {
+      "name": "US Address with pre-filled city and state",
+      "text": "3800 North Lamar suite 200",
+      "address": {
+        "city_locality": "Austin",
+        "state_province": "TX",
+        "country_code": "US"
+      },
+      "description": "Текст з частково заповненою адресою (місто, штат, країна)"
+    },
+    {
+      "name": "Address with name and city",
+      "text": "suite 200",
+      "address": {
+        "name": "Margie McMiller",
+        "address_line1": "3800 North Lamar",
+        "city_locality": "Austin",
+        "state_province": "TX",
+        "country_code": "US"
+      },
+      "description": "Текст з майже повною адресою, потрібно лише додати suite"
+    }
+  ],
+  "edge_cases": [
+    {
+      "name": "Minimal address",
+      "text": "123 Main St New York NY 10001",
+      "description": "Мінімальна адреса без імені"
+    },
+    {
+      "name": "Address with abbreviations",
+      "text": "John Doe 456 N Main St Apt 3B Chicago IL 60601",
+      "description": "Адреса з абревіатурами (N, St, Apt)"
+    },
+    {
+      "name": "Address with zip+4",
+      "text": "Jane Smith 789 Oak Avenue Los Angeles CA 90001-1234",
+      "description": "Адреса з розширеним ZIP кодом (ZIP+4)"
+    }
+  ]
+}
+
